@@ -27,6 +27,8 @@ section {
   --color-black-200: #282732;
   --color-blue-50: #839cb5;
   --color-blue-100: #2d2d38;
+  /* Primary accent color changed to teal */
+  --color-accent: #2dd4bf;
 }
 
 @layer utilities {
